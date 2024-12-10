@@ -2,7 +2,8 @@
 Foundry stores compendiums as level databases. In order to finely track changes and ease bulk operations, we can convert the contents of these databases into JSON source files and store only those files. By re-exporting the database contents after a changes to the compendiums, we can confirm the exact changes to the source files before committing them to the repo. We can also rebuild the pack databases at anytime from known clean source files.
 
 ## Setting up a Development Environment
-1. Git clone to a *project_folder*
+1. Create a fork of the _foundryvtt-shadowdark-community-content_ project
+1. Git clone the forked project to a *project_folder*
 2. While in the *project_folder* install dependencies by running `npm install`
 3. `npm run build`
 4. Start a local Foundry instance. From the main setup screen, to go application configuration (two cog wheels) and copy the *User Data Path*.
