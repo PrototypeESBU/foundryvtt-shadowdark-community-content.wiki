@@ -11,7 +11,7 @@ Foundry stores compendiums as level databases. In order to finely track changes 
 7. Verify the Shadowdark Community Content module is loaded.
 
 ## Capturing Changes
-1. Start foundry and load into a world with Shadowdark Community Content Loaded.
+1. Start foundry and load into a world with Shadowdark Community Content activated.
 2. Unlock and make changes to the compendiums.
 3. Stop foundry
 4. Run `npm run export` in the project folder to capture database changes to *project_folder/data/packs*
